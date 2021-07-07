@@ -1,1 +1,1 @@
-![GraphViz](damcounts/damcounts.Graphviz.png)
+[[https://github.com/salmonetics/bpa/blob/master/damcounts/damcounts.Graphviz.png|alt=GraphViz]]
