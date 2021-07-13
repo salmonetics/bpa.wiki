@@ -1,1 +1,1 @@
-spawnertrends.gv.png
+[[https://github.com/salmonetics/bpa/blob/master/spawnertrends/spawnertrends.gv.png|alt=GraphViz]]
