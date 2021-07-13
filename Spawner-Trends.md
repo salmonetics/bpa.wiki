@@ -1,4 +1,5 @@
 ## Description
+Trends of spawner estimates for Columbia Basin salmonid populations are provided. Trends are computed as change in 5 or 10 year geomean for estimates over comparison periods. Estimates can include/exclude hatchery origin spawners and jacks (for Chinook)
 
 ## Data Sources
 Spawner estimates are obtained from the following sources:
