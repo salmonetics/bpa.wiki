@@ -1,6 +1,11 @@
 ## Description
 
-## Data
+## Data Source
+
+
+
+## Data Pipeline
+[[https://github.com/salmonetics/bpa/blob/master/damcounts/damcounts.Graphviz.png|alt=GraphViz]]
 
 ## Disclaimers
 Notes on the DART Adult Passage Dataset
@@ -69,6 +74,3 @@ Adult passage data for Tumwater Dam is the combination of released counts, refer
 
 ### Steelhead Counts
 The Steelhead parameter includes both hatchery and wild counts. Prior to 1995 wild steelhead data was not published on a daily basis. The Steelhead-Wild parameter is a subset of the total steelhead and may include unmarked hatchery fish.
-
-## Data Pipeline
-[[https://github.com/salmonetics/bpa/blob/master/damcounts/damcounts.Graphviz.png|alt=GraphViz]]
