@@ -7,8 +7,7 @@
 ## Data Pipeline
 [[https://github.com/salmonetics/bpa/blob/master/damcounts/damcounts.Graphviz.png|alt=GraphViz]]
  
-1. Base query: [http://www.cbr.washington.edu/dart/query/adult_annual_sum](http://www.cbr.washington.edu/dart/query/adult_annual_sum)
- Accessed via R:
+1. Base query: [http://www.cbr.washington.edu/dart/query/adult_annual_sum](http://www.cbr.washington.edu/dart/query/adult_annual_sum) \Accessed via R:
  http://www.cbr.washington.edu/dart/cs/php/rpt/adult_annual.php?sc=1&outputFormat=csv&proj=BON&startdate=1%2F1&enddate=12%2F31&run=
  Recursively query DART for all dams:
  ("BON","IHR","JDA","LGS","LWG","LMN","MCN","PRD","PRO","ROZ","RIS","RRH","TDA","TUM","WAN","WEL","WFF","ZOS")
