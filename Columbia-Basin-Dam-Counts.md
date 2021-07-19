@@ -2,10 +2,9 @@
 
 ## Data Source
 
-Data is obtained from the Data Access in Real Time (DART) website: 
-[http://www.cbr.washington.edu/dart](UW DART)
+Data is obtained from the Data Access in Real Time (DART) website. Annual summaries and daily mean cumulative values for fish counts are retrieve at the end of the calendar year using R code. Daily counts and river temperature and flow readings are obtained but querying DART directly using JavaScript in the web browser.
 
-### DART queries used (accessed via R and javascript) 
+### DART queries used (accessed via R and JavaScript) 
 1. [http://www.cbr.washington.edu/dart/query/adult_annual_sum](http://www.cbr.washington.edu/dart/query/adult_annual_sum)
 
 2. [http://www.cbr.washington.edu/dart/query/adult_daily](http://www.cbr.washington.edu/dart/query/adult_daily)
