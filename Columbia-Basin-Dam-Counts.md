@@ -2,10 +2,8 @@
 
 ## Data Source
 
-
-
-## Data Pipeline
-[[https://github.com/salmonetics/bpa/blob/master/damcounts/damcounts.Graphviz.png|alt=GraphViz]]
+Data is obtained from the Data Access in Real Time (DART) website: 
+[http://www.cbr.washington.edu/dart](UW DART)
 
 ### DART queries used (accessed via R and javascript) 
 1. [http://www.cbr.washington.edu/dart/query/adult_annual_sum](http://www.cbr.washington.edu/dart/query/adult_annual_sum)
@@ -17,6 +15,11 @@
 4. [http://www.cbr.washington.edu/dart/query/adult_daily](http://www.cbr.washington.edu/dart/query/adult_daily)
 
 5. [http://www.cbr.washington.edu/dart/query/river_graph_text](http://www.cbr.washington.edu/dart/query/river_graph_text)
+
+## Data Pipeline
+[[https://github.com/salmonetics/bpa/blob/master/damcounts/damcounts.Graphviz.png|alt=GraphViz]]
+
+
 
 
 ## Disclaimers
