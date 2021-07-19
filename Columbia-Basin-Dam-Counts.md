@@ -6,6 +6,24 @@
 
 ## Data Pipeline
 [[https://github.com/salmonetics/bpa/blob/master/damcounts/damcounts.Graphviz.png|alt=GraphViz]]
+ 
+1. Base query:
+ [http://www.cbr.washington.edu/dart/query/adult_annual_sum](http://www.cbr.washington.edu/dart/query/adult_annual_sum)
+ Accessed via R:
+ http://www.cbr.washington.edu/dart/cs/php/rpt/adult_annual.php?sc=1&outputFormat=csv&proj=BON&startdate=1%2F1&enddate=12%2F31&run=
+ Recursively query DART for all dams:
+ ("BON","IHR","JDA","LGS","LWG","LMN","MCN","PRD","PRO","ROZ","RIS","RRH","TDA","TUM","WAN","WEL","WFF","ZOS")
+
+2. Base query:
+ http://www.cbr.washington.edu/dart/query/adult_basin_sum
+ Recursively query DART for all years:
+ http://www.cbr.washington.edu/dart/cs/php/rpt/adult_basin_sum.php?sc=1&outputFormat=csv&year=2021
+
+3. Base query:
+ http://www.cbr.washington.edu/dart/query/adult_daily
+http://www.cbr.washington.edu/dart/cs/php/rpt/adult_daily.php?sc=1&outputFormat=csv&year=2021&proj=BON&span=no&startdate=1%2F1&enddate=12%2F31&run=&syear=2021&eyear=2021
+
+http://www.cbr.washington.edu/dart/query/river_graph_text
 
 ## Disclaimers
 Notes on the DART Adult Passage Dataset
